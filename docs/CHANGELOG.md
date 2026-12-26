@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-26 04:03 - Online
+
+- Die Seite läuft auf https://fivehyperion.github.io/ und ist in meinem
+  GitHub-Profil verlinkt. `docs/VERIFIKATION.md` nachgezogen.
+- Geprüft: `pruefen.py` gut.
+
 ## 2026-12-26 03:50 - Coming Soon
 
 - Neuer Bereich "Coming Soon" mit dem Titelbild, im Winter verschneit, sonst
