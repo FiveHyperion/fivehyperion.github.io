@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<title>{{titel}}</title>
+<meta name="description" content="{{beschreibung}}">
+{{kanonisch}}
+<link rel="icon" href="bilder/zeichen.svg" type="image/svg+xml">
+<link rel="preload" href="schrift/pixelify-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="stil.css?{{stand}}">
+<script type="module" src="js/seite.js?{{stand}}"></script>
+</head>
+<body>
+<a class="sprung" href="#profil">Zum Profil</a>
+<header class="kopf">
+  <a class="marke" href="./">{{titel}}</a>
+  <nav aria-label="Seite">
+    <a href="#profil">Profil</a>
+    <a href="#projekte">Projekte</a>
+    <a href="{{github}}" rel="me">GitHub</a>
+    <button type="button" id="licht" class="himmel" role="switch" aria-checked="false" aria-label="Nacht" title="Tag und Nacht" hidden>
+      <svg viewBox="0 0 34 16" aria-hidden="true" shape-rendering="crispEdges">
+        <path class="luft" d="M2 0h30v1h1v1h1v12h-1v1h-1v1H2v-1H1v-1H0V2h1V1h1z"/>
+        <path class="wolken" d="M20 9h3V8h5v1h3v2H19v-1h1zM17 4h2V3h4v1h2v1h-8z"/>
+        <path class="sterne" d="M5 4h1v1H5zM10 9h1v1h-1zM14 3h1v1h-1zM7 12h1v1H7zM15 11h1v1h-1z"/>
+        <g class="kugel">
+          <path class="scheibe" d="M5 2h6v1h2v2h1v6h-1v2h-2v1H5v-1H3v-2H2V5h1V3h2z"/>
+          <path class="krater" d="M9 4h2v2H9zM5 7h2v3H5zM9 10h2v1H9z"/>
+        </g>
+      </svg>
+    </button>
+  </nav>
+</header>
+<main>
+  <h1>{{ueberschrift}}</h1>
+
+  <section class="spielplatz" aria-label="Zum Ausprobieren">
+    <div class="buehne" id="buehne" role="tabpanel" aria-labelledby="m-hof">
+      <canvas id="bild" tabindex="0" role="application" aria-describedby="hinweis"></canvas>
+      <noscript><p class="ohne">Die spielbaren Szenen brauchen JavaScript. Alle Projekte stehen weiter unten.</p></noscript>
+      <p class="punkte" id="punkte"></p>
+      <p class="hinweis" id="hinweis"></p>
+      <div class="knoepfe">
+        <button type="button" class="taste" id="jahreszeit" hidden>{{z_jahreszeit}}<span id="jahreszeit-name">Winter</span></button>
+        <button type="button" class="taste" id="pause" hidden>{{z_pause}}</button>
+      </div>
+    </div>
+    <div class="module" role="tablist" aria-label="Szene wählen">
+{{module}}
+    </div>
+    <div class="szene">
+      <p><b id="szene-name">{{szene_name}}</b> <span class="stand" id="szene-stand">{{szene_stand}}</span><br>
+      <span id="szene-text">{{szene_text}}</span></p>
+    </div>
+  </section>
+
+  <section id="profil" class="profil" aria-labelledby="t-profil">
+    <h2 id="t-profil">Profil</h2>
+    <div class="karte">
+      <div class="portraet"><pre id="portraet" role="img" aria-label="Porträt aus Schriftzeichen, das sich langsam dreht">{{portraet}}</pre></div>
+      <div class="zahlen">
+{{karte}}
+      </div>
+    </div>
+  </section>
+
+  <section id="projekte" class="projekte" aria-labelledby="t-projekte">
+    <h2 id="t-projekte">Projekte</h2>
+{{projekte}}
+  </section>
+</main>
+<footer>
+  <a href="{{github}}">GitHub</a>
+  <a href="impressum.html">Impressum</a>
+  <a href="datenschutz.html">Datenschutz</a>
+  <span>Ohne Cookies, ohne Tracking.</span>
+</footer>
+</body>
+</html>

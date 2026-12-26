@@ -1,0 +1,164 @@
+{
+  "hinweis": "freigegeben erst auf true setzen, wenn das Projekt wirklich oeffentlich sein darf. Nicht freigegebene gar nicht erst eintragen, das Repo ist oeffentlich.",
+  "szenen": [
+    {
+      "id": "hof",
+      "projekt": "hof",
+      "tat": "Säen und ernten",
+      "farbe": "gruen"
+    },
+    {
+      "id": "dudelmon",
+      "projekt": "dudelmon",
+      "tat": "Springen und fangen",
+      "farbe": "oliv"
+    },
+    {
+      "id": "fivecrusch",
+      "projekt": "fivecrusch",
+      "tat": "Drei in eine Reihe",
+      "farbe": "rot"
+    },
+    {
+      "id": "sternbild",
+      "projekt": "sternbild",
+      "tat": "Drehen und antippen",
+      "farbe": "blau"
+    }
+  ],
+  "gruppen": [
+    {
+      "titel": "Spiele",
+      "projekte": [
+        {
+          "id": "hof",
+          "name": "Heavy Heart",
+          "zusatz": "Arbeitstitel",
+          "freigegeben": true,
+          "stand": "in Arbeit",
+          "text": "Gemütliches Pixel-Farming-Spiel: Hof aufbauen, das Dorf kennenlernen, Schulden loswerden. Komplett offline, für Windows.",
+          "technik": "Godot"
+        },
+        {
+          "id": "dudelmon",
+          "name": "Dudelmon",
+          "freigegeben": true,
+          "stand": "Idee",
+          "text": "Ein Game-Boy-Spiel in Assembler: immer höher springen und unterwegs eigene Monster fangen.",
+          "technik": "Assembler, RGBDS"
+        },
+        {
+          "id": "fivecrusch",
+          "name": "FiveCrusch",
+          "freigegeben": true,
+          "stand": "spielbar",
+          "text": "Match-3 mit sieben Steinen und Kettenreaktionen, für Windows und Linux, ganz ohne fremde Bibliothek.",
+          "technik": "C++17"
+        },
+        {
+          "id": "crypt",
+          "name": "Crypt of the Soul Warriors",
+          "freigegeben": true,
+          "stand": "durchspielbar",
+          "text": "Deutsches Textabenteuer mit echten Würfeln, vier Enden und einer erfundenen Sprache zum Enträtseln.",
+          "technik": "C#"
+        },
+        {
+          "id": "atomi",
+          "name": "Atomi",
+          "freigegeben": true,
+          "stand": "Prototyp",
+          "text": "Idle-Clicker rund um Atome: Kraftwerk bauen, Missionen bestreiten, neu anfangen und stärker werden.",
+          "technik": "Godot"
+        },
+        {
+          "id": "knight",
+          "name": "A Knight Of Honor",
+          "freigegeben": true,
+          "stand": "Prototyp",
+          "text": "3D-Actionspiel um einen verwundeten Ritter mit zerbrochenem Schwert. Im Kampf zählt die Haltung.",
+          "technik": "Unity, C#"
+        }
+      ]
+    },
+    {
+      "titel": "KI auf eigener Hardware",
+      "projekte": [
+        {
+          "id": "norbert",
+          "name": "Norbert",
+          "freigegeben": true,
+          "stand": "läuft täglich",
+          "text": "Sprachassistent in Gestalt einer Robbe. Er hört, denkt und spricht auf dem eigenen Rechner.",
+          "technik": "Python, Ollama"
+        },
+        {
+          "id": "sternbild",
+          "name": "sternbild",
+          "freigegeben": true,
+          "stand": "nutzbar",
+          "text": "Vektordatenbanken als Sternenhimmel: Was ähnlich ist, steht nah beieinander.",
+          "technik": "Rust, TypeScript"
+        }
+      ]
+    },
+    {
+      "titel": "Apps fürs Handy",
+      "projekte": [
+        {
+          "id": "bookshelf",
+          "name": "Bookshelf",
+          "freigegeben": true,
+          "stand": "nutzbar",
+          "text": "Das eigene Bücherregal in der Tasche: Buch scannen, einsortieren, Lesezeit messen. Ohne Konto, ohne Netz.",
+          "technik": "Kotlin"
+        },
+        {
+          "id": "fitback",
+          "name": "FitBack",
+          "freigegeben": true,
+          "stand": "Prototyp",
+          "text": "Training, Ernährung und Körperwerte festhalten. Alles bleibt auf dem Gerät.",
+          "technik": "Kotlin"
+        },
+        {
+          "id": "snapmatch",
+          "name": "SnapMatch",
+          "freigegeben": true,
+          "stand": "Prototyp",
+          "text": "Zwei Fotos vom selben Raum: Die App findet, was fehlt, neu ist oder woanders steht.",
+          "technik": "TypeScript, ONNX"
+        }
+      ]
+    },
+    {
+      "titel": "Werkzeuge",
+      "projekte": [
+        {
+          "id": "satisfactory",
+          "name": "SatisfactoryBlueprint",
+          "freigegeben": true,
+          "stand": "nutzbar",
+          "text": "Plant Produktionsketten für Satisfactory und rechnet Bänder und Strom durch.",
+          "technik": "C#, WPF"
+        },
+        {
+          "id": "ageofknowledge",
+          "name": "age-of-knowledge",
+          "freigegeben": true,
+          "stand": "nutzbar",
+          "text": "Liest Aufnahmen aus Age of Empires II und sagt, was in der Partie gut lief und was nicht.",
+          "technik": "Python, React"
+        },
+        {
+          "id": "obitermi",
+          "name": "ObiTermi",
+          "freigegeben": true,
+          "stand": "nutzbar",
+          "text": "Schlanker Markdown-Editor fürs Terminal, gebaut für ein altes Netbook mit 2 GB Speicher.",
+          "technik": "C++17"
+        }
+      ]
+    }
+  ]
+}

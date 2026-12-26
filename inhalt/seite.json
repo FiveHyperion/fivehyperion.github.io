@@ -1,0 +1,14 @@
+{
+  "titel": "FiveHyperion",
+  "ueberschrift": "Ich baue Spiele, Apps und KI, die auf dem eigenen Rechner bleibt.",
+  "beschreibung": "Spiele und Programme von FiveHyperion: ein Pixel-Hof, ein Game-Boy-Sprungspiel, lokale KI und Apps ohne Konto. Oben auf der Seite direkt zum Ausprobieren.",
+  "github": "https://github.com/FiveHyperion",
+  "adresse": "https://fivehyperion.github.io/",
+  "impressum": {
+    "freigegeben": false,
+    "name": "",
+    "anschrift": [],
+    "email": ""
+  },
+  "hosting": "github-pages"
+}

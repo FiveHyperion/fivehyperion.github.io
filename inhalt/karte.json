@@ -1,0 +1,95 @@
+{
+ "bloecke": [
+  {
+   "titel": "fivehyperion@github",
+   "zeilen": [
+    [
+     "OS",
+     "Windows, Linux, macOS, Android"
+    ],
+    [
+     "Uptime.GitHub",
+     "2 years, 0 months, 7 days"
+    ],
+    [
+     "Host",
+     "OSZ IMT"
+    ],
+    [
+     "Kernel",
+     "Azubi FI Anwendungsentwicklung"
+    ],
+    [
+     "IDE",
+     "Claude Code, OpenCode, VS Code"
+    ],
+    [
+     "Languages.Programming",
+     "Python, C++, C#, Kotlin, JS/TS"
+    ],
+    [
+     "Languages.Real",
+     "German, English"
+    ],
+    [
+     "Hobbies.Tech",
+     "Gamedev, Real AI Engineering"
+    ],
+    [
+     "Hobbies.Life",
+     "Gaming, Table Tennis"
+    ]
+   ]
+  },
+  {
+   "titel": "Stack",
+   "zeilen": [
+    [
+     "AI.Local",
+     "Ollama, llama.cpp, LM Studio, ComfyUI"
+    ],
+    [
+     "Game.Engines",
+     "Unity, Godot, SDL3, Win32/GDI"
+    ],
+    [
+     "Mobile",
+     "Android (Kotlin), React Native"
+    ],
+    [
+     "Hardware",
+     "NVIDIA Jetson, PineTime"
+    ],
+    [
+     "Tools",
+     "Docker, CMake, Git, PowerShell, Obsidian"
+    ]
+   ]
+  },
+  {
+   "titel": "GitHub Stats",
+   "zeilen": [
+    [
+     "Repos",
+     "57 {Contributed: 1}"
+    ],
+    [
+     "Stars",
+     "5"
+    ],
+    [
+     "Commits",
+     "2,950"
+    ],
+    [
+     "Followers",
+     "0"
+    ],
+    [
+     "Lines of Code",
+     "1,117,354 ( 1,478,924++, 361,570-- )"
+    ]
+   ]
+  }
+ ]
+}
