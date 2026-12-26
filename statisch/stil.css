@@ -134,6 +134,14 @@ h1 { font-size: clamp(1.6rem, 2.9vw, 2.6rem); padding: .3rem var(--rand) 1.2rem;
 .szene b { font: 600 1.25rem var(--pixel); }
 .stand { display: inline-block; color: var(--akzent); font-size: .9375rem; }
 
+/* Coming Soon */
+.bald { display: grid; grid-template-columns: minmax(0, 60rem) minmax(16rem, 26rem); gap: 1.5rem clamp(1.5rem, 4vw, 4rem); align-items: center; padding: clamp(3.5rem, 9vw, 6.5rem) var(--rand) 0; }
+.titelbild img { display: block; width: 100%; height: auto; image-rendering: pixelated; }
+.titelbild .spring, [data-jahreszeit]:not([data-jahreszeit="winter"]) .titelbild .winter { display: none; }
+[data-jahreszeit]:not([data-jahreszeit="winter"]) .titelbild .spring { display: block; }
+.ansage h2 { font-size: clamp(2.2rem, 4.6vw, 3.8rem); color: var(--akzent); margin-bottom: 1rem; }
+.ansage b { font: 600 1.4rem var(--pixel); font-variant-ligatures: none; }
+
 /* Profilkarte */
 .profil, .projekte { padding: clamp(3.5rem, 9vw, 6.5rem) var(--rand) 0; }
 h2 { font-size: clamp(1.6rem, 3.2vw, 2.4rem); margin-bottom: 1.4rem; }
@@ -175,6 +183,8 @@ footer a { padding: .4rem 0; }
   #jahreszeit-name { position: absolute; clip-path: inset(50%); }
 }
 @media (max-width: 52rem) {
+  .bald { grid-template-columns: minmax(0, 1fr); }
+  .titelbild { margin: 0 calc(-1 * var(--rand)); }
   .karte { grid-template-columns: minmax(0, 1fr); width: auto; }
   .portraet { max-width: 24rem; }
   .gruppe { grid-template-columns: minmax(0, 1fr); }

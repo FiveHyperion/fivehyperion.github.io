@@ -1,5 +1,11 @@
 {
   "hinweis": "freigegeben erst auf true setzen, wenn das Projekt wirklich oeffentlich sein darf. Nicht freigegebene gar nicht erst eintragen, das Repo ist oeffentlich.",
+  "bald": {
+    "projekt": "hof",
+    "titel": "Coming Soon",
+    "zusatz": "Der Name ist noch ein Arbeitstitel.",
+    "bild_text": "Titelbild des Spiels: ein Hof mit Haus und Scheune, davor sitzt ein Hund"
+  },
   "szenen": [
     {
       "id": "hof",
@@ -35,7 +41,7 @@
           "name": "Heavy Heart",
           "zusatz": "Arbeitstitel",
           "freigegeben": true,
-          "stand": "in Arbeit",
+          "stand": "Coming Soon",
           "text": "Gemütliches Pixel-Farming-Spiel: Hof aufbauen, das Dorf kennenlernen, Schulden loswerden. Komplett offline, für Windows.",
           "technik": "Godot"
         },

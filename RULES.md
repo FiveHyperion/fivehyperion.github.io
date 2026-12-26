@@ -12,7 +12,8 @@ Dieses Regelwerk konkretisiert mein portfolioweites Regelwerk.
   `inhalt/projekte.json`. Name, Anschrift und E-Mail stehen nur im Impressum
   und nur mit `"freigegeben": true` in `inhalt/seite.json`.
 - `python bauen.py --veroeffentlichen` lässt alles andere weg und bricht ab,
-  wenn das Impressum fehlt.
+  wenn das Impressum fehlt. Ausnahme ist `"spaeter": true`: So habe ich die
+  Seite bewusst ohne Angaben gestartet, bis das Gewerbe angemeldet ist.
 - Das Repo ist öffentlich gedacht. Nicht freigegebene Einträge dürfen deshalb
   auch nicht in der Git-Geschichte stehen.
 

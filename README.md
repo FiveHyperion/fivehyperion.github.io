@@ -3,7 +3,7 @@
 Meine eigene Webseite: oben vier Szenen zum Ausprobieren, darunter mein
 Profil und meine Projekte.
 
-**Stand:** Entwurf - läuft lokal, noch nicht veröffentlicht.
+**Stand:** nutzbar - https://fivehyperion.github.io/, das Impressum folgt.
 
 ## Schnellstart
 

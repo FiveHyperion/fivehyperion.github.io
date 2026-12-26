@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-26 03:50 - Coming Soon
+
+- Neuer Bereich "Coming Soon" mit dem Titelbild, im Winter verschneit, sonst
+  im Frühling (`werkzeuge/titelbild_holen.py`, Feld `bald` in
+  `inhalt/projekte.json`).
+- Die Seite geht zuerst ohne Impressum-Angaben online (`spaeter` in
+  `inhalt/seite.json`). Sie folgen nach der Gewerbeanmeldung.
+
 ## 2026-12-26 03:28 - Projekte freigegeben
 
 - 14 Projekte, die Spielgrafik und ein öffentliches Repo sind freigegeben.

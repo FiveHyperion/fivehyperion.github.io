@@ -6,6 +6,7 @@
   "adresse": "https://fivehyperion.github.io/",
   "impressum": {
     "freigegeben": false,
+    "spaeter": true,
     "name": "",
     "anschrift": [],
     "email": ""

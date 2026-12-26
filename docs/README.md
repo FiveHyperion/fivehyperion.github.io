@@ -12,7 +12,8 @@
 | neue Grafik aus dem Spiel holen | `python werkzeuge/sprites_packen.py <Ordner>` |
 
 Den Namen des Farming-Spiels gibt es genau einmal: Feld `name` beim Projekt
-`hof`. Alle Dateinamen sind davon unabhängig.
+`hof`. Er steht außerdem im Titelbild: bei einem neuen Namen das neue Bild mit
+`werkzeuge/titelbild_holen.py` holen.
 
 ## Aufbau
 
